@@ -1,18 +1,498 @@
 {
-  "usuarios": [
+  "selecoes": [
     {
-      "id": "187cb7e5-e097-4224-8bc7-b610c855e2b1",
-      "login": "admin",
-      "senha": "123",
-      "nome": "Administrador do Sistema",
-      "email": "admin@abc.com"
+      "id": 1,
+      "nome": "Brasil",
+      "descricaoCurta": "Pentacampeão mundial.",
+      "descricaoCompleta": "O Brasil é a seleção mais vencedora da história das Copas do Mundo, com cinco títulos conquistados. Conhecida pelo futebol ofensivo e pela habilidade de seus jogadores, a equipe revelou lendas como Pelé, Ronaldo, Ronaldinho e Neymar. É a única seleção presente em todas as edições do torneio.",
+      "imagem": "https://flagcdn.com/w320/br.png",
+      "categoria": "América do Sul",
+      "valor": "5 títulos",
+      "tags": ["CONMEBOL", "FIFA", "Copa do Mundo"],
+      "destaque": true
     },
     {
-      "id": "ec37c83d-4b7f-458d-9e10-3fda7d37cd3e",
-      "login": "user",
-      "senha": "123",
-      "nome": "Usuario Comum",
-      "email": "user@abc.com"
-    }
+      "id": 2,
+      "nome": "Argentina",
+      "descricaoCurta": "Tricampeã mundial.",
+      "descricaoCompleta": "A Argentina é uma das maiores potências do futebol mundial. Campeã mundial em três oportunidades, a seleção construiu sua história com craques como Diego Maradona e Lionel Messi. É conhecida pela competitividade e pela paixão de seus torcedores.",
+      "imagem": "https://flagcdn.com/w320/ar.png",
+      "categoria": "América do Sul",
+      "valor": "3 títulos",
+      "tags": ["CONMEBOL", "FIFA"],
+      "destaque": true
+    },
+    {
+      "id": 3,
+      "nome": "Uruguai",
+      "descricaoCurta": "Bicampeão mundial.",
+      "descricaoCompleta": "O Uruguai foi o primeiro campeão da Copa do Mundo em 1930 e voltou a conquistar o torneio em 1950. Apesar de sua população reduzida, mantém uma tradição impressionante no futebol internacional e costuma ser um adversário muito competitivo.",
+      "imagem": "https://flagcdn.com/w320/uy.png",
+      "categoria": "América do Sul",
+      "valor": "2 títulos",
+      "tags": ["CONMEBOL"],
+      "destaque": true
+    },
+    {
+      "id": 4,
+      "nome": "Equador",
+      "descricaoCurta": "Força crescente sul-americana.",
+      "descricaoCompleta": "O Equador vem se consolidando como uma força emergente do futebol sul-americano. A seleção tem participado regularmente das Copas do Mundo e é conhecida por sua velocidade, intensidade física e jovens talentos.",
+      "imagem": "https://flagcdn.com/w320/ec.png",
+      "categoria": "América do Sul",
+      "valor": "0 títulos",
+      "tags": ["CONMEBOL"],
+      "destaque": false
+    },
+    {
+      "id": 5,
+      "nome": "Colômbia",
+      "descricaoCurta": "Tradicional seleção sul-americana.",
+      "descricaoCompleta":  "A Colômbia possui uma rica tradição no futebol e revelou grandes jogadores ao longo de sua história. A seleção é reconhecida pelo estilo técnico de jogo e por campanhas marcantes em torneios internacionais.",
+      "imagem": "https://flagcdn.com/w320/co.png",
+      "categoria": "América do Sul",
+      "valor": "0 títulos",
+      "tags": ["CONMEBOL"],
+      "destaque": false
+    },
+    {
+      "id": 6,
+      "nome": "Paraguai",
+      "descricaoCurta": "Seleção competitiva da CONMEBOL.",
+      "descricaoCompleta": "O Paraguai é uma seleção tradicional da América do Sul e costuma ser um adversário difícil de enfrentar. Sua história conta com participações importantes em Copas do Mundo e campanhas marcantes na Copa América. A equipe é conhecida pela força defensiva e determinação.",
+      "imagem": "https://flagcdn.com/w320/py.png",
+      "categoria": "América do Sul",
+      "valor": "0 títulos",
+      "tags": ["CONMEBOL"],
+      "destaque": false
+    },
+    {
+      "id": 7,
+      "nome": "Estados Unidos",
+      "descricaoCurta": "Uma das anfitriãs da Copa 2026.",
+      "descricaoCompleta": "Os EUA sediarão a Copa do Mundo de 2026 junto com Canadá e México.",
+      "imagem": "https://flagcdn.com/w320/us.png",
+      "categoria": "América do Norte",
+      "valor": "0 títulos",
+      "tags": ["CONCACAF"],
+      "destaque": true
+    },
+    {
+      "id": 8,
+      "nome": "México",
+      "descricaoCurta": "Seleção tradicional da CONCACAF.",
+      "descricaoCompleta": "O México é presença frequente em Copas do Mundo.",
+      "imagem": "https://flagcdn.com/w320/mx.png",
+      "categoria": "América do Norte",
+      "valor": "0 títulos",
+      "tags": ["CONCACAF"],
+      "destaque": true
+    },
+    {
+      "id": 9,
+      "nome": "Canadá",
+      "descricaoCurta": "Uma das anfitriãs da Copa 2026.",
+      "descricaoCompleta": "O Canadá vem crescendo no cenário internacional.",
+      "imagem": "https://flagcdn.com/w320/ca.png",
+      "categoria": "América do Norte",
+      "valor": "0 títulos",
+      "tags": ["CONCACAF"],
+      "destaque": false
+    },
+    {
+      "id": 10,
+      "nome": "Panamá",
+      "descricaoCurta": "Seleção em crescimento.",
+      "descricaoCompleta": "O Panamá busca consolidar sua presença em torneios mundiais.",
+      "imagem": "https://flagcdn.com/w320/pa.png",
+      "categoria": "América do Norte",
+      "valor": "0 títulos",
+      "tags": ["CONCACAF"],
+      "destaque": false
+    },
+  
+
+{
+  "id": 11,
+  "nome": "Costa Rica",
+  "descricaoCurta": "Seleção tradicional da CONCACAF.",
+  "descricaoCompleta": "A Costa Rica ficou famosa pela campanha histórica na Copa de 2014.",
+  "imagem": "https://flagcdn.com/w320/cr.png",
+  "categoria": "América do Norte",
+  "valor": "0 títulos",
+  "tags": ["CONCACAF"],
+  "destaque": false
+},
+{
+  "id": 12,
+  "nome": "Japão",
+  "descricaoCurta": "Potência do futebol asiático.",
+  "descricaoCompleta": "O Japão participa regularmente das Copas do Mundo desde 1998.",
+  "imagem": "https://flagcdn.com/w320/jp.png",
+  "categoria": "Ásia",
+  "valor": "0 títulos",
+  "tags": ["AFC"],
+  "destaque": true
+},
+{
+  "id": 13,
+  "nome": "Coreia do Sul",
+  "descricaoCurta": "Uma das principais seleções da Ásia.",
+  "descricaoCompleta": "A Coreia do Sul alcançou as semifinais da Copa do Mundo de 2002.",
+  "imagem": "https://flagcdn.com/w320/kr.png",
+  "categoria": "Ásia",
+  "valor": "0 títulos",
+  "tags": ["AFC"],
+  "destaque": true
+},
+{
+  "id": 14,
+  "nome": "Austrália",
+  "descricaoCurta": "Seleção competitiva da AFC.",
+  "descricaoCompleta": "A Austrália disputa as eliminatórias asiáticas desde 2006.",
+  "imagem": "https://flagcdn.com/w320/au.png",
+  "categoria": "Oceania",
+  "valor": "0 títulos",
+  "tags": ["AFC"],
+  "destaque": false
+},
+{
+  "id": 15,
+  "nome": "Irã",
+  "descricaoCurta": "Uma das forças do Oriente Médio.",
+  "descricaoCompleta": "O Irã é presença constante nas últimas edições da Copa.",
+  "imagem": "https://flagcdn.com/w320/ir.png",
+  "categoria": "Ásia",
+  "valor": "0 títulos",
+  "tags": ["AFC"],
+  "destaque": false
+},
+{
+  "id": 16,
+  "nome": "Arábia Saudita",
+  "descricaoCurta": "Tradicional seleção asiática.",
+  "descricaoCompleta": "A Arábia Saudita ganhou destaque ao vencer a Argentina na Copa de 2022.",
+  "imagem": "https://flagcdn.com/w320/sa.png",
+  "categoria": "Ásia",
+  "valor": "0 títulos",
+  "tags": ["AFC"],
+  "destaque": false
+},
+{
+  "id": 17,
+  "nome": "Catar",
+  "descricaoCurta": "Sede da Copa de 2022.",
+  "descricaoCompleta": "O Catar conquistou destaque internacional ao sediar o Mundial de 2022.",
+  "imagem": "https://flagcdn.com/w320/qa.png",
+  "categoria": "Ásia",
+  "valor": "0 títulos",
+  "tags": ["AFC"],
+  "destaque": false
+},
+{
+  "id": 18,
+  "nome": "Uzbequistão",
+  "descricaoCurta": "Seleção emergente da Ásia.",
+  "descricaoCompleta": "O Uzbequistão vem crescendo e conquistando espaço no futebol asiático.",
+  "imagem": "https://flagcdn.com/w320/uz.png",
+  "categoria": "Ásia",
+  "valor": "0 títulos",
+  "tags": ["AFC"],
+  "destaque": false
+},
+{
+  "id": 19,
+  "nome": "Jordânia",
+  "descricaoCurta": "Seleção em ascensão.",
+  "descricaoCompleta": "A Jordânia vive um dos melhores momentos de sua história no futebol.",
+  "imagem": "https://flagcdn.com/w320/jo.png",
+  "categoria": "Ásia",
+  "valor": "0 títulos",
+  "tags": ["AFC"],
+  "destaque": false
+},
+{
+  "id": 20,
+  "nome": "Iraque",
+  "descricaoCurta": "Representante tradicional do Oriente Médio.",
+  "descricaoCompleta": "O Iraque busca retomar o protagonismo no futebol asiático.",
+  "imagem": "https://flagcdn.com/w320/iq.png",
+  "categoria": "Ásia",
+  "valor": "0 títulos",
+  "tags": ["AFC"],
+  "destaque": false
+}
+
+,
+{
+  "id": 21,
+  "nome": "França",
+  "descricaoCurta": "Bicampeã mundial.",
+  "descricaoCompleta": "A França conquistou as Copas do Mundo de 1998 e 2018.",
+  "imagem": "https://flagcdn.com/w320/fr.png",
+  "categoria": "Europa",
+  "valor": "2 títulos",
+  "tags": ["UEFA", "FIFA"],
+  "destaque": true
+},
+{
+  "id": 22,
+  "nome": "Espanha",
+  "descricaoCurta": "Campeã mundial em 2010.",
+  "descricaoCompleta": "A Espanha conquistou sua primeira Copa do Mundo na África do Sul em 2010.",
+  "imagem": "https://flagcdn.com/w320/es.png",
+  "categoria": "Europa",
+  "valor": "1 título",
+  "tags": ["UEFA", "FIFA"],
+  "destaque": true
+},
+{
+  "id": 23,
+  "nome": "Alemanha",
+  "descricaoCurta": "Tetracampeã mundial.",
+  "descricaoCompleta": "A Alemanha é uma das seleções mais vitoriosas da história da Copa do Mundo.",
+  "imagem": "https://flagcdn.com/w320/de.png",
+  "categoria": "Europa",
+  "valor": "4 títulos",
+  "tags": ["UEFA", "FIFA"],
+  "destaque": true
+},
+{
+  "id": 24,
+  "nome": "Inglaterra",
+  "descricaoCurta": "Campeã mundial em 1966.",
+  "descricaoCompleta": "A Inglaterra venceu sua única Copa do Mundo jogando em casa.",
+  "imagem": "https://flagcdn.com/w320/gb-eng.png",
+  "categoria": "Europa",
+  "valor": "1 título",
+  "tags": ["UEFA", "FIFA"],
+  "destaque": true
+},
+{
+  "id": 25,
+  "nome": "Portugal",
+  "descricaoCurta": "Seleção de tradição europeia.",
+  "descricaoCompleta": "Portugal ganhou destaque mundial com gerações lideradas por grandes craques.",
+  "imagem": "https://flagcdn.com/w320/pt.png",
+  "categoria": "Europa",
+  "valor": "0 títulos",
+  "tags": ["UEFA"],
+  "destaque": true
+},
+{
+  "id": 26,
+  "nome": "Países Baixos",
+  "descricaoCurta": "Tradicional seleção europeia.",
+  "descricaoCompleta": "Os Países Baixos foram vice-campeões mundiais em três oportunidades.",
+  "imagem": "https://flagcdn.com/w320/nl.png",
+  "categoria": "Europa",
+  "valor": "0 títulos",
+  "tags": ["UEFA"],
+  "destaque": true
+},
+{
+  "id": 27,
+  "nome": "Bélgica",
+  "descricaoCurta": "Uma das forças recentes da Europa.",
+  "descricaoCompleta": "A Bélgica alcançou o terceiro lugar na Copa do Mundo de 2018.",
+  "imagem": "https://flagcdn.com/w320/be.png",
+  "categoria": "Europa",
+  "valor": "0 títulos",
+  "tags": ["UEFA"],
+  "destaque": false
+},
+{
+  "id": 28,
+  "nome": "Croácia",
+  "descricaoCurta": "Vice-campeã mundial em 2018.",
+  "descricaoCompleta": "A Croácia surpreendeu o mundo ao chegar à final da Copa de 2018.",
+  "imagem": "https://flagcdn.com/w320/hr.png",
+  "categoria": "Europa",
+  "valor": "0 títulos",
+  "tags": ["UEFA"],
+  "destaque": true
+},
+{
+  "id": 29,
+  "nome": "Suíça",
+  "descricaoCurta": "Presença constante em Copas.",
+  "descricaoCompleta": "A Suíça é conhecida por sua organização tática e regularidade.",
+  "imagem": "https://flagcdn.com/w320/ch.png",
+  "categoria": "Europa",
+  "valor": "0 títulos",
+  "tags": ["UEFA"],
+  "destaque": false
+},
+{
+  "id": 30,
+  "nome": "Dinamarca",
+  "descricaoCurta": "Seleção tradicional europeia.",
+  "descricaoCompleta": "A Dinamarca conquistou a Eurocopa de 1992 e participa frequentemente de grandes torneios.",
+  "imagem": "https://flagcdn.com/w320/dk.png",
+  "categoria": "Europa",
+  "valor": "0 títulos",
+  "tags": ["UEFA"],
+  "destaque": false
+}
+
+,
+{
+  "id": 31,
+  "nome": "Sérvia",
+  "descricaoCurta": "Seleção competitiva do leste europeu.",
+  "descricaoCompleta": "A Sérvia possui tradição no futebol europeu e participa regularmente das eliminatórias da Copa do Mundo.",
+  "imagem": "https://flagcdn.com/w320/rs.png",
+  "categoria": "Europa",
+  "valor": "0 títulos",
+  "tags": ["UEFA"],
+  "destaque": false
+},
+{
+  "id": 32,
+  "nome": "Polônia",
+  "descricaoCurta": "Terra de grandes atacantes.",
+  "descricaoCompleta": "A Polônia tem tradição em Copas do Mundo e já alcançou o terceiro lugar em duas edições.",
+  "imagem": "https://flagcdn.com/w320/pl.png",
+  "categoria": "Europa",
+  "valor": "0 títulos",
+  "tags": ["UEFA"],
+  "destaque": false
+},
+{
+  "id": 33,
+  "nome": "Noruega",
+  "descricaoCurta": "Seleção em crescimento.",
+  "descricaoCompleta": "A Noruega busca retornar ao protagonismo internacional com uma nova geração de talentos.",
+  "imagem": "https://flagcdn.com/w320/no.png",
+  "categoria": "Europa",
+  "valor": "0 títulos",
+  "tags": ["UEFA"],
+  "destaque": false
+},
+{
+  "id": 34,
+  "nome": "Áustria",
+  "descricaoCurta": "Tradicional seleção europeia.",
+  "descricaoCompleta": "A Áustria possui longa história no futebol internacional e diversas participações em Copas.",
+  "imagem": "https://flagcdn.com/w320/at.png",
+  "categoria": "Europa",
+  "valor": "0 títulos",
+  "tags": ["UEFA"],
+  "destaque": false
+},
+{
+  "id": 35,
+  "nome": "Escócia",
+  "descricaoCurta": "Uma das seleções mais antigas do mundo.",
+  "descricaoCompleta": "A Escócia faz parte da história do futebol e possui torcedores apaixonados.",
+  "imagem": "https://flagcdn.com/w320/gb-sct.png",
+  "categoria": "Europa",
+  "valor": "0 títulos",
+  "tags": ["UEFA"],
+  "destaque": false
+},
+{
+  "id": 36,
+  "nome": "Marrocos",
+  "descricaoCurta": "Semifinalista da Copa de 2022.",
+  "descricaoCompleta": "Marrocos fez história ao se tornar a primeira seleção africana a chegar às semifinais de uma Copa do Mundo.",
+  "imagem": "https://flagcdn.com/w320/ma.png",
+  "categoria": "África",
+  "valor": "0 títulos",
+  "tags": ["CAF"],
+  "destaque": true
+},
+{
+  "id": 37,
+  "nome": "Senegal",
+  "descricaoCurta": "Uma das forças africanas.",
+  "descricaoCompleta": "O Senegal ganhou destaque mundial por suas boas campanhas em torneios internacionais.",
+  "imagem": "https://flagcdn.com/w320/sn.png",
+  "categoria": "África",
+  "valor": "0 títulos",
+  "tags": ["CAF"],
+  "destaque": true
+},
+{
+  "id": 38,
+  "nome": "Egito",
+  "descricaoCurta": "Maior campeão da Copa Africana.",
+  "descricaoCompleta": "O Egito é uma das seleções mais tradicionais do continente africano.",
+  "imagem": "https://flagcdn.com/w320/eg.png",
+  "categoria": "África",
+  "valor": "0 títulos",
+  "tags": ["CAF"],
+  "destaque": false
+},
+{
+  "id": 39,
+  "nome": "Tunísia",
+  "descricaoCurta": "Presença frequente em Copas.",
+  "descricaoCompleta": "A Tunísia é uma das seleções africanas com maior número de participações em Mundiais.",
+  "imagem": "https://flagcdn.com/w320/tn.png",
+  "categoria": "África",
+  "valor": "0 títulos",
+  "tags": ["CAF"],
+  "destaque": false
+},
+{
+  "id": 40,
+  "nome": "Argélia",
+  "descricaoCurta": "Seleção tradicional do norte da África.",
+  "descricaoCompleta": "A Argélia é conhecida por campanhas marcantes em Copas do Mundo e Copa Africana.",
+  "imagem": "https://flagcdn.com/w320/dz.png",
+  "categoria": "África",
+  "valor": "0 títulos",
+  "tags": ["CAF"],
+  "destaque": false
+}
+
+,
+{
+  "id": 41,
+  "nome": "Nigéria",
+  "descricaoCurta": "Uma das maiores forças da África.",
+  "descricaoCompleta": "A Nigéria possui diversas participações em Copas do Mundo e tradição no futebol africano.",
+  "imagem": "https://flagcdn.com/w320/ng.png",
+  "categoria": "África",
+  "valor": "0 títulos",
+  "tags": ["CAF"],
+  "destaque": true
+},
+{
+  "id": 42,
+  "nome": "Camarões",
+  "descricaoCurta": "Seleção histórica da África.",
+  "descricaoCompleta": "Camarões foi a primeira seleção africana a chegar às quartas de final de uma Copa do Mundo.",
+  "imagem": "https://flagcdn.com/w320/cm.png",
+  "categoria": "África",
+  "valor": "0 títulos",
+  "tags": ["CAF"],
+  "destaque": true
+},
+{
+  "id": 43,
+  "nome": "Gana",
+  "descricaoCurta": "Seleção competitiva africana.",
+  "descricaoCompleta": "Gana ficou muito próxima de alcançar uma semifinal de Copa do Mundo em 2010.",
+  "imagem": "https://flagcdn.com/w320/gh.png",
+  "categoria": "África",
+  "valor": "0 títulos",
+  "tags": ["CAF"],
+  "destaque": false
+},
+{
+  "id": 44,
+  "nome": "Costa do Marfim",
+  "descricaoCurta": "Tradicional seleção africana.",
+  "descricaoCompleta": "A Costa do Marfim revelou grandes jogadores e é uma potência regional.",
+  "imagem": "https://flagcdn.com/w320/ci.png",
+  "categoria": "África",
+  "valor": "0 títulos",
+  "tags": ["CAF"],
+  "destaque": false
+}
   ]
 }
+
+
